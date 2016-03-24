@@ -1,3 +1,3 @@
 Welcome to the dri wiki!
 
-Descrição do primeiro deploy manual com Django + Apache + RedHat 7
+* [Deploy](https://github.com/linea-it/dri/wiki/Deploy)
