@@ -1,6 +1,6 @@
 SO = CentOS 7
 
-Foi criado um novo usuario, o /home desse usuario precisa da permissão 755 para que o apache possa ler o diretorio
+Foi criado um novo usuário, o /home desse usuario precisa da permissão 755 para que o apache possa ler o diretorio
 
 ## Criar o virtualenv
 ```
@@ -69,35 +69,8 @@ python manage.py runserver <HOST>:<PORT>
 depois de testar saia do servidor com CONTROL-C.
 
 ## Configuração do Apache
-Criar um arquivo de configuracao para virtual Host
-```
-vim /etc/httpd/conf.d/dri.conf
+criar um arquivo conf para o site seguindo esta descrição [link](https://github.com/linea-it/dri/wiki/Apache-VirtualHost)
 
-LoadModule wsgi_module modules/mod_wsgi.so
-<VirtualHost *:80>
-
-    ErrorLog /home/des-dri/dri_error.log
-    CustomLog /home/des-dri/dri_access.log combined
-
-    # Django wsgi
-    <Directory /home/des-dri/api/dri>
-        <Files wsgi.py>
-            Require all granted
-        </Files>
-    </Directory>
-
-    WSGIDaemonProcess dri python-path=/home/des-dri/api:/home/des-dri/env/lib/python3.4/site-packages
-    WSGIProcessGroup dri
-    WSGIScriptAlias /dri/api /home/des-dri/api/dri/wsgi.py
-
-    # Django Static files
-    Alias /static /home/des-dri/api/dri/static
-    <Directory /home/des-dri/api/dri/static>
-        Require all granted
-    </Directory>
-
-</VirtualHost>
-```
 
 ## Alterar o arquivo WSGI
 alterar o arquivo wsgi para mudar o arquivo de settings padrão.
