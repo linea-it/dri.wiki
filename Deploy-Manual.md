@@ -1,8 +1,6 @@
-# Deploy Manual 
-
 SO = CentOS 7
 
-Foi criado um novo usuario, o home desse usuario precisa da permissão 755 para que o apache possa ler o diretorio
+Foi criado um novo usuario, o /home desse usuario precisa da permissão 755 para que o apache possa ler o diretorio
 
 ## Criar o virtualenv
 ```
