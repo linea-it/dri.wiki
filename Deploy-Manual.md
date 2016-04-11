@@ -36,7 +36,24 @@ alterar a diretriz DATABASES
 
 
 ### Sqlite3
-Banco de Dados com Sqlite já esta configurado por default.
+Banco de Dados com Sqlite configurado por default.
+
+Criar um diretório para o arquivo de banco de dados.
+```
+mkdir /home/<user>/db
+
+```
+Editar o arquivo api/dri/settings/<instance>.py 
+colocar na variavel database o path completo para o arquivo de banco de dados.
+Exemplo:
+```
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': '/home/des-dri/db/driapi_testing.db',
+    }
+}
+```
 
 ## Inicar o banco de Dados
 ```
@@ -44,10 +61,14 @@ python manage.py makemigrations
 python manage.py migrate
 
 ```
-### Sqlite3
-Alterar pemissao do arquivo sqlite3 para que o apache possa acessar.
+#### Sqlite3
+
+Depois de Iniciar o banco de dados um arquivo .db sera criado nesse diretório, e necessario que o apache tenha permissão.
+
 ```
-chmod 777 <databasename>.db
+sudo chown <user>:apache api
+sudo chown <user>:apache api/<nome_do_banco>.db
+
 ```
 
 ## Criar super usuario
