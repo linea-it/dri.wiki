@@ -4,7 +4,7 @@
 
 `from django.contrib.auth.models import User`
 
-`u = User.objects.get(username='admin')`
+`u = User.objects.get(username='<username>')`
 
 `token = Token.objects.create(user=u)`
 
