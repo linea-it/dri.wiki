@@ -8,14 +8,14 @@ ticket   | Char | 6    | False | Esta chave é usada para associar o owner do pr
 
 
 ## Process
-name                | type | size | Null  |
---------------------|------|------|-------| 
-process_name        | Char | 128  |       |
-process_id          | PositiveInteger |   |
-owner_username      | Char | 128  | False |
-process_start_date  | DateTime |  | 
-process_end_date    | DateTime |  |
-process_description | Char | 128  |
-process_comment     | Char | 128  |
-releases            | | |
-products            | | |
+name                | type | size | Null  | Description
+--------------------|------|------|-------| ------------------------------------- |
+process_name        | Char | 128  |       | Internal name do processo de origem ou nome do pipeline que o gerou |
+process_id          | PositiveInteger | | | Original process_id |  
+owner_username      | Char | 128  | False | Display name do proprietário original do processo. |
+process_start_date  | DateTime |  |       | Data de inicio de execução do processo na origem |
+process_end_date    | DateTime |  |       | Data de termino da execução do processo na origem |
+process_description | Char | 128  |       | Descrição do processo ou Readme |
+process_comment     | Char | 128  |       | Comentário utilizado na submissão do processo |
+releases            | | | | Lista dos Releases associados ao processo |
+products            | | | | Lista de {product} produtos do processo |
