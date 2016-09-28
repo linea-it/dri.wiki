@@ -42,5 +42,12 @@ scheme       | Char | 128  |       | Schema name da tabela no banco de catalogos
 table        | Char | 128  | False | Table name no banco de catalogos.
 
 ## Map
+name         | type                 | size | Null  | Description
+-------------|----------------------|------|-------| ------------------------------------- |
+scheme       | Char                 | 128  |       | Schema name da tabela no banco de catalogos quando houver. 
+table        | Char                 | 128  | False | Table name no banco de catalogos.
+filter       | Char                 | 3    |       | Banda ex: g, r, i, z, y ... Todos os valores disponiveis podem ser obtidos na Api projecthost/filters/.
+nside        | PositiveSmallInteger |      | False | valores aceitos para nsize: [16, 32, 64, 128, 256, 512, 1024, 2048, 4096].
+ordering     | Char                 | 8    | False | valores aceitos para ordering: [ring, nest].
 
 ## Mask
