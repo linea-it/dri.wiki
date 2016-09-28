@@ -17,7 +17,7 @@ process_start_date  | DateTime |  |       | Data de inicio de execução do proc
 process_end_date    | DateTime |  |       | Data de termino da execução do processo na origem |
 process_description | Char | 128  |       | Descrição do processo ou Readme |
 process_comment     | Char | 128  |       | Comentário utilizado na submissão do processo |
-releases            | | | | Lista dos Releases associados ao processo |
+releases            | | | | Lista dos Releases associados ao processo ver: [{releases}](#releases)|
 products            | | | | Lista de [{product}](#product) produtos do processo |
 
 ## Product
