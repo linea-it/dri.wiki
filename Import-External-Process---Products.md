@@ -51,3 +51,9 @@ nside        | PositiveSmallInteger |      | False | valores aceitos para nsize:
 ordering     | Char                 | 8    | False | valores aceitos para ordering: [ring, nest].
 
 ## Mask
+
+
+### Releases
+Este atributo possui o mesmo comportamento para processo ou produto, usa o internal_name de um release para fazer a ligação entre o processo ou produto com o release. os valores aceitos podem ser obtidos na Api projecthost/releases.
+deve ser sempre uma lista mesmo que só tenha um release o valor deve ser passado como array. ex:
+`"releases": ["y3a1_coadd_test_01"]`
