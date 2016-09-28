@@ -21,3 +21,17 @@ releases            | | | | Lista dos Releases associados ao processo |
 products            | | | | Lista de [{product}](#product) produtos do processo |
 
 ## Product
+name         | type | size | Null  | Description
+-------------|------|------|-------| ------------------------------------- |
+type         | Char |      | False |
+class        | Char | 128  | False |
+name         | Char | 128  | False |
+product_id   | Char | 128  |       |
+display_name | Char | 128  |       |
+version      | Char | 128  |       |
+description  | Char | 1024 |       |
+scheme       | Char | 128  |       |
+table        | Char | 128  |       |
+releases     |      |      |       |
+fields       |      |      |       |
+
