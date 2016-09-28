@@ -120,3 +120,8 @@ Body:
         }]
     }
 }```
+
+## Authorization
+A autorização para realizar um import é composta por 2 elementos: 
+### Token
+O token é utilizado para autenticar a requisição esse atributo não representa um usuário mas a Instancia ou aplicação que está realizando a integração. através deste parâmetro que deve ser passado pelo Header da requisição é que o import vai determinar a origem do que está sendo importado, cada aplicação que for ter acesso a esta integração deve ser adicionada a API ver 
