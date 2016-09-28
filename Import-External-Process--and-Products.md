@@ -32,6 +32,7 @@ version      | Char | 128  |       | Versão do produto.
 description  | Char | 1024 |       | Descrição do produto
 releases     |      |      |       | Lista dos Releases associados ao produto ver: [{releases}](#releases)|
 fields       |      |      |       | Lista dos Fields associados ao produto ver: [{fields}](#fields)|
+filter       | Char | 3    |       | Banda ex: g, r, i, z, Y ... Todos os valores disponíveis podem ser obtidos na Api projecthost/filters/.
 
 ## Catalog
 name         | type | size | Null  | Description
@@ -44,7 +45,6 @@ name         | type                 | size | Null  | Description
 -------------|----------------------|------|-------| ------------------------------------- |
 scheme       | Char                 | 128  |       | Schema name da tabela no banco de catalogos quando houver. 
 table        | Char                 | 128  | False | Table name no banco de catalogos.
-filter       | Char                 | 3    |       | Banda ex: g, r, i, z, Y ... Todos os valores disponíveis podem ser obtidos na Api projecthost/filters/.
 nside        | PositiveSmallInteger |      | False | valores aceitos para nsize: [16, 32, 64, 128, 256, 512, 1024, 2048, 4096].
 ordering     | Char                 | 8    | False | valores aceitos para ordering: [ring, nest].
 
@@ -53,7 +53,7 @@ name         | type                 | size | Null  | Description
 -------------|----------------------|------|-------| ------------------------------------- |
 scheme       | Char                 | 128  |       | Schema name da tabela no banco de catalogos quando houver. 
 table        | Char                 | 128  | False | Table name no banco de catalogos.
-filter       | Char                 | 3    |       | Banda ex: g, r, i, z, y ... Todos os valores disponiveis podem ser obtidos na Api http://localhost:8000/filters/.
+filter       | Char                 | 3    |       | 
 
 ### Releases
 Este atributo possui o mesmo comportamento para processo ou produto, usa o internal_name de um release para fazer a ligação entre o processo ou produto com o release. os valores aceitos podem ser obtidos na Api http://localhost:8000/releases/.
