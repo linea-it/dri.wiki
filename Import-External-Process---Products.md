@@ -32,7 +32,7 @@ version      | Char | 128  |       |
 description  | Char | 1024 |       |
 scheme       | Char | 128  |       |
 table        | Char | 128  |       |
-releases     |      |      |       |
+releases     |      |      |       | Lista dos Releases associados ao produto ver: [{releases}](#releases)|
 fields       |      |      |       |
 
 ## Catalog
