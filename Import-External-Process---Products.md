@@ -18,4 +18,6 @@ process_end_date    | DateTime |  |       | Data de termino da execução do pro
 process_description | Char | 128  |       | Descrição do processo ou Readme |
 process_comment     | Char | 128  |       | Comentário utilizado na submissão do processo |
 releases            | | | | Lista dos Releases associados ao processo |
-products            | | | | Lista de {product} produtos do processo |
+products            | | | | Lista de [{product}](#product) produtos do processo |
+
+## Product
