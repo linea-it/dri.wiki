@@ -61,3 +61,47 @@ Este atributo permite fazer a ligação entre um produto e um field, deve ser ut
 para releases sem fields ou com um único field (All) esse atributo pode ser ignorado e a ligação pode ser feita usando apenas o campo releases.
 os fields disponiveis podem ser obtidos pela API na url projecthost/fields/
 ex: `"fields": ["y1a1_coadd_stripe82", "y1a1_coadd_spt"]`
+
+
+Exemplo:
+
+```json
+{
+    "ticket":"XQW8283",
+    "process": {
+        "owner_username": "carlosadean",
+        "process_name": "internal_name_do_processo",
+        "process_id": "10022250",
+        "process_start_date": "2016-06-27T10:00:00Z",
+        "process_end_date": "2016-06-27T08:00:00Z",
+        "process_description": "some process description",
+        "process_comment": "some comments about my process",
+        "releases": ["y3a1_coadd_test_01"],
+        "products": [{
+            "type": "map",
+            "class": "systematic_maps_mag_limit",
+            "product_id": "1001",
+            "name": "test_maps_ring",           
+            "display_name": "My Map 5",
+            "version": "1.0",            
+            "scheme": "",
+            "table": "tablename",
+            "releases": ["y3a1_coadd_test_01"],
+            "nside":4096,
+            "ordering":"ring",
+            "filter": "g",
+            "description": ""
+        },{
+            "type": "catalog",
+            "class": "galaxy_clusters",
+            "product_id": "1002",
+            "name": "my_galaxy_clusters_catalog",            
+            "display_name": "My Catalog",
+            "version": "1.0",           
+            "scheme": "",
+            "table": "tablename",
+            "releases": ["y3a1_coadd_test_01"],
+            "description": ""            
+        }]
+    }
+}```
