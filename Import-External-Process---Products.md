@@ -126,4 +126,33 @@ Body:
 ## Authorization
 A autorização para realizar um import é composta por 2 elementos: 
 ### Token
-O token é utilizado para autenticar a requisição esse atributo não representa um usuário mas a Instancia ou aplicação que está realizando a integração. através deste parâmetro que deve ser passado pelo Header da requisição é que o import vai determinar a origem do que está sendo importado, cada aplicação que for ter acesso a esta integração deve ser adicionada a API ver [Create Token](https://github.com/linea-it/dri/wiki/Create-User-Token)/linea-it/dri/wiki/Create-User-Token
+O token é utilizado para autenticar a requisição esse atributo não representa um usuário mas a Instância ou aplicação que está realizando a integração. através deste parâmetro que deve ser passado pelo Header da requisição é que o import vai determinar a origem do que está sendo importado, cada aplicação que for ter acesso a esta integração deve ser adicionada a API ver [Create Token](https://github.com/linea-it/dri/wiki/Create-User-Token).
+Obs: o valor do parametro dever ter a string Token seguida de um espaçao e depois o token.
+ex: 
+`Authorization: Token f114316cea318f3ad8c08156a2fb3bc01518a223`
+
+### Ticket
+O ticket é uma chave composta por letras e numeros que deve ser obitida pela API, e deve ser adquirida antes da requisição de import. 
+Request
+
+`method: POST`
+
+`url: http://localhost:8000/importauthorization/` Substituir localhost pelo projecthost
+
+Headers:
+
+`Content-Type: application/json`
+
+`Authorization: Basic string_authorization`  essa string é gerada com por uma base64(username, password)
+
+A reposta dessa Requisição vai ser:
+
+```json
+{
+    "ticket": "TET5560"
+}
+```
+
+
+
+
