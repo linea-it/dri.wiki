@@ -70,13 +70,13 @@ Request
 
 `method: POST`
 
-`url: http://localhost:8000/importexternalprocess/ (Substituir localhost pelo projecthost`
+`url: http://localhost:8000/importexternalprocess/` Substituir localhost pelo projecthost
 
 Headers:
 
 `Content-Type: application/json`
 
-`Authorization: Token string_token`  (ver [{Authorization}](#authorization) )
+`Authorization: Token string_token`  ver [Authorization](#authorization)
 
 Body:
 
