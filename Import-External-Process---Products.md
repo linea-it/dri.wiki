@@ -52,11 +52,12 @@ ordering     | Char                 | 8    | False | valores aceitos para orderi
 
 
 ### Releases
-Este atributo possui o mesmo comportamento para processo ou produto, usa o internal_name de um release para fazer a ligação entre o processo ou produto com o release. os valores aceitos podem ser obtidos na Api projecthost/releases.
+Este atributo possui o mesmo comportamento para processo ou produto, usa o internal_name de um release para fazer a ligação entre o processo ou produto com o release. os valores aceitos podem ser obtidos na Api projecthost/releases/.
 deve ser sempre uma lista mesmo que só tenha um release o valor deve ser passado como array. ex:
 `"releases": ["y3a1_coadd_test_01"]`
 
 ### Fields
 Este atributo permite fazer a ligação entre um produto e um field, deve ser utilizado com produtos que foram gerados a partir de um release com mais de um field exemplo produtos gerados pelo Y1A1 com seus fields SPT, Stripe82, etc. nestes casos o atributo releases pode ser omitindo e no momento da importação sera criada a ligação com os respectivos releases a partir dos seus fields.
 para releases sem fields ou com um único field (All) esse atributo pode ser ignorado e a ligação pode ser feita usando apenas o campo releases.
+os fields disponiveis podem ser obtidos pela API na url projecthost/fields/
 ex: `"fields": ["y1a1_coadd_stripe82", "y1a1_coadd_spt"]`
