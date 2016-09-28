@@ -23,7 +23,7 @@ products            | | | | Lista de [{product}](#product) produtos do processo 
 ## Product
 name         | type | size | Null  | Description
 -------------|------|------|-------| ------------------------------------- |
-type         | Char |      | False |
+type         | Char |      | False | Define qual tipo de produto está sendo importado. os tipos atualmente suportados são: [{catalog}](#catalog), [{map}](#map), [{mask}](#mask)
 class        | Char | 128  | False |
 name         | Char | 128  | False |
 product_id   | Char | 128  |       |
@@ -36,6 +36,10 @@ releases     |      |      |       |
 fields       |      |      |       |
 
 ## Catalog
+name         | type | size | Null  | Description
+-------------|------|------|-------| ------------------------------------- |
+scheme       | Char | 128  |       | Schema name da tabela no banco de catalogos quando houver. 
+table        | Char | 128  | False | Table name no banco de catalogos.
 
 ## Map
 
