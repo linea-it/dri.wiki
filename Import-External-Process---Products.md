@@ -25,15 +25,13 @@ name         | type | size | Null  | Description
 -------------|------|------|-------| ------------------------------------- |
 type         | Char |      | False | Define qual tipo de produto está sendo importado. os tipos atualmente suportados são: [{catalog}](#catalog), [{map}](#map), [{mask}](#mask)
 class        | Char | 128  | False |
-name         | Char | 128  | False |
-product_id   | Char | 128  |       |
-display_name | Char | 128  |       |
-version      | Char | 128  |       |
-description  | Char | 1024 |       |
-scheme       | Char | 128  |       |
-table        | Char | 128  |       |
+name         | Char | 128  | False | Internal name do produto na origem.
+product_id   | Char | 128  |       | Id do produto na origem.
+display_name | Char | 128  |       | Display name do produto que sera utilizado pelas interfaces.
+version      | Char | 128  |       | Versão do produto.
+description  | Char | 1024 |       | Descrição do produto
 releases     |      |      |       | Lista dos Releases associados ao produto ver: [{releases}](#releases)|
-fields       |      |      |       |
+fields       |      |      |       | Lista dos Fields associados ao produto ver: [{fields}](#fields)|
 
 ## Catalog
 name         | type | size | Null  | Description
@@ -57,3 +55,8 @@ ordering     | Char                 | 8    | False | valores aceitos para orderi
 Este atributo possui o mesmo comportamento para processo ou produto, usa o internal_name de um release para fazer a ligação entre o processo ou produto com o release. os valores aceitos podem ser obtidos na Api projecthost/releases.
 deve ser sempre uma lista mesmo que só tenha um release o valor deve ser passado como array. ex:
 `"releases": ["y3a1_coadd_test_01"]`
+
+### Fields
+Este atributo permite fazer a ligação entre um produto e um field, deve ser utilizado com produtos que foram gerados a partir de um release com mais de um field exemplo produtos gerados pelo Y1A1 com seus fields SPT, Stripe82, etc. nestes casos o atributo releases pode ser omitindo e no momento da importação sera criada a ligação com os respectivos releases a partir dos seus fields.
+para releases sem fields ou com um único field (All) esse atributo pode ser ignorado e a ligação pode ser feita usando apenas o campo releases.
+ex: `"fields": ["y1a1_coadd_stripe82", "y1a1_coadd_spt"]`
