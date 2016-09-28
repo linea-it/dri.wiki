@@ -24,7 +24,7 @@ products            | | | | Lista de [{product}](#product) produtos do processo 
 name         | type | size | Null  | Description
 -------------|------|------|-------| ------------------------------------- |
 type         | Char |      | False | Define qual tipo de produto está sendo importado. os tipos atualmente suportados são: [{catalog}](#catalog), [{map}](#map), [{mask}](#mask)
-class        | Char | 128  | False |
+class        | Char | 128  | False | internal name da classe de produto. verificar na API http://localhost:8000/productclass/.
 name         | Char | 128  | False | Internal name do produto na origem.
 product_id   | Char | 128  |       | Id do produto na origem.
 display_name | Char | 128  |       | Display name do produto que sera utilizado pelas interfaces.
@@ -49,10 +49,14 @@ nside        | PositiveSmallInteger |      | False | valores aceitos para nsize:
 ordering     | Char                 | 8    | False | valores aceitos para ordering: [ring, nest].
 
 ## Mask
-
+name         | type                 | size | Null  | Description
+-------------|----------------------|------|-------| ------------------------------------- |
+scheme       | Char                 | 128  |       | Schema name da tabela no banco de catalogos quando houver. 
+table        | Char                 | 128  | False | Table name no banco de catalogos.
+filter       | Char                 | 3    |       | Banda ex: g, r, i, z, y ... Todos os valores disponiveis podem ser obtidos na Api http://localhost:8000/filters/.
 
 ### Releases
-Este atributo possui o mesmo comportamento para processo ou produto, usa o internal_name de um release para fazer a ligação entre o processo ou produto com o release. os valores aceitos podem ser obtidos na Api projecthost/releases/.
+Este atributo possui o mesmo comportamento para processo ou produto, usa o internal_name de um release para fazer a ligação entre o processo ou produto com o release. os valores aceitos podem ser obtidos na Api http://localhost:8000/releases/.
 deve ser sempre uma lista mesmo que só tenha um release o valor deve ser passado como array. ex:
 `"releases": ["y3a1_coadd_test_01"]`
 
