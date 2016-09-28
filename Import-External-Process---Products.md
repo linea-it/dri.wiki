@@ -132,7 +132,8 @@ ex:
 `Authorization: Token f114316cea318f3ad8c08156a2fb3bc01518a223`
 
 ### Ticket
-O ticket é uma chave composta por letras e numeros que deve ser obitida pela API, e deve ser adquirida antes da requisição de import. 
+O ticket é associado a um usuario e senha e será uma chave composta por letras e números que deve ser obitida pela API, e deve ser adquirida antes da requisição de import. 
+
 Request
 
 `method: POST`
