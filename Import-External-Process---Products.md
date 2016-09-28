@@ -35,3 +35,8 @@ table        | Char | 128  |       |
 releases     |      |      |       |
 fields       |      |      |       |
 
+## Catalog
+
+## Map
+
+## Mask
