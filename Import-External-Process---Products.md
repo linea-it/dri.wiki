@@ -1,5 +1,12 @@
 Descrição da Api para importação de Processos e produtos
 
+## Common
+name     | type | size | Null  | Description
+---------|------|------|-------| ------------------------------------- |
+ticket   | Char | 6    | False | Esta chave é usada para associar o owner do processo/produto importado a um usuário |
+
+
+
 ## Process
 name                | type | size | Null  |
 --------------------|------|------|-------| 
