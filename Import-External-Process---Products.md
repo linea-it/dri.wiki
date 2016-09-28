@@ -3,7 +3,7 @@ Descrição da Api para importação de Processos e produtos
 ## Common
 name     | type | size | Null  | Description
 ---------|------|------|-------| ------------------------------------- |
-ticket   | Char | 6    | False | Esta chave é usada para associar o owner do processo/produto importado a um usuário |
+ticket   | Char | 6    | False | Esta chave é usada para associar o owner do processo/produto importado a um usuário ver [Ticket](#ticket)|
 
 
 
@@ -144,7 +144,7 @@ Headers:
 
 `Content-Type: application/json`
 
-`Authorization: Basic string_authorization`  essa string é gerada com por uma base64(username, password)
+`Authorization: Basic string_authorization`  essa string é gerada com por uma base64(username + ':' + password)
 
 A reposta dessa Requisição vai ser:
 
@@ -153,7 +153,9 @@ A reposta dessa Requisição vai ser:
     "ticket": "TET5560"
 }
 ```
+Exemplo de para gerar a string_authorization no javascript.
 
+`var key = window.btoa(username + ':' + password);`
 
 
 
