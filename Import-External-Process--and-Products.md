@@ -68,7 +68,7 @@ ex: `"fields": ["y1a1_coadd_stripe82", "y1a1_coadd_spt"]`
 
 
 # Exemplo:
-Este exemplo importa um processo com 2 produtos de tipos diferentes um do tipo map e outro catalog.
+Este exemplo importa um processo com 3 produtos de tipos diferentes map, catalog e mask.
 para importar esse processo deve se fazer uma Ajax Request para a API usando os seguintes parametros
 Request
 
@@ -121,6 +121,18 @@ Body:
             "table": "tablename",
             "releases": ["y3a1_coadd_test_01"],
             "description": ""            
+        },{
+            "type": "mask",
+            "class": "molygon",
+            "product_id": "1003",
+            "name": "test_mask",
+            "display_name": "My Mask 1",
+            "version": "1.0",                       
+            "scheme": "",
+            "table": "tablename",
+            "releases": ["y3a1_coadd_test_01"],
+            "filter": "g",
+            "description": "",
         }]
     }
 }
