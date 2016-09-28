@@ -63,7 +63,22 @@ os fields disponiveis podem ser obtidos pela API na url projecthost/fields/
 ex: `"fields": ["y1a1_coadd_stripe82", "y1a1_coadd_spt"]`
 
 
-Exemplo:
+# Exemplo:
+Este exemplo importa um processo com 2 produtos de tipos diferentes um do tipo map e outro catalog.
+para importar esse processo deve se fazer uma Ajax Request para a API usando os seguintes parametros
+Request
+
+`method: POST`
+
+`url: http://localhost:8000/importexternalprocess/ (Substituir localhost pelo projecthost`
+
+Headers:
+
+`Content-Type: application/json`
+
+`Authorization: Token string_token`  (ver [{Authorization}](#authorization) )
+
+Body:
 
 ```json
 {
