@@ -11,7 +11,7 @@ ticket   | Char | 6    | False | Esta chave é usada para associar o owner do pr
 name                | type | size | Null  | Description
 --------------------|------|------|-------| ------------------------------------- |
 process_name        | Char | 128  |       | Internal name do processo de origem ou nome do pipeline que o gerou |
-process_id          | PositiveInteger | | | Original process_id |  
+process_id          | Char | 128  |       | Original process_id |  
 owner_username      | Char | 128  | False | Display name do proprietário original do processo. |
 process_start_date  | DateTime |  |       | Data de inicio de execução do processo na origem |
 process_end_date    | DateTime |  |       | Data de termino da execução do processo na origem |
