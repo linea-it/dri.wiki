@@ -37,13 +37,13 @@ filter       | Char | 3    |       | Banda ex: g, r, i, z, Y ... Todos os valore
 ## Catalog
 name         | type | size | Null  | Description
 -------------|------|------|-------| ------------------------------------- |
-scheme       | Char | 128  |       | Schema name da tabela no banco de catalogos quando houver. 
+schema       | Char | 128  |       | Schema name da tabela no banco de catalogos quando houver. 
 table        | Char | 128  | False | Table name no banco de catalogos.
 
 ## Map
 name         | type                 | size | Null  | Description
 -------------|----------------------|------|-------| ------------------------------------- |
-scheme       | Char                 | 128  |       | Schema name da tabela no banco de catalogos quando houver. 
+schema       | Char                 | 128  |       | Schema name da tabela no banco de catalogos quando houver. 
 table        | Char                 | 128  | False | Table name no banco de catalogos.
 nside        | PositiveSmallInteger |      | False | valores aceitos para nsize: [16, 32, 64, 128, 256, 512, 1024, 2048, 4096].
 ordering     | Char                 | 8    | False | valores aceitos para ordering: [ring, nest].
@@ -51,7 +51,7 @@ ordering     | Char                 | 8    | False | valores aceitos para orderi
 ## Mask
 name         | type                 | size | Null  | Description
 -------------|----------------------|------|-------| ------------------------------------- |
-scheme       | Char                 | 128  |       | Schema name da tabela no banco de catalogos quando houver. 
+schema       | Char                 | 128  |       | Schema name da tabela no banco de catalogos quando houver. 
 table        | Char                 | 128  | False | Table name no banco de catalogos.
 filter       | Char                 | 3    |       | 
 
@@ -103,7 +103,7 @@ Body:
             "name": "test_maps_ring",           
             "display_name": "My Map 5",
             "version": "1.0",            
-            "scheme": "",
+            "schema": "",
             "table": "tablename",
             "releases": ["y3a1_coadd_test_01"],
             "nside":4096,
@@ -117,7 +117,7 @@ Body:
             "name": "my_galaxy_clusters_catalog",            
             "display_name": "My Catalog",
             "version": "1.0",           
-            "scheme": "",
+            "schema": "",
             "table": "tablename",
             "releases": ["y3a1_coadd_test_01"],
             "description": ""            
@@ -128,7 +128,7 @@ Body:
             "name": "test_mask",
             "display_name": "My Mask 1",
             "version": "1.0",                       
-            "scheme": "",
+            "schema": "",
             "table": "tablename",
             "releases": ["y3a1_coadd_test_01"],
             "filter": "g",
