@@ -23,4 +23,16 @@ sencha app clean            # used to remove no more used files (produced in pre
 sencha app build production
 # replace the visiomatic builded files with the original (correct) ones
 /bin/cp -a ../packages/local/visiomatic/src/visiomatic/dist/* ../build/production/Sky/packages/local/visiomatic/src/visiomatic/dist/
+
+## SkyViewer
+
+```
+cd ~/dri/frontend/target/
+# Warn, at upgrade time, it will remove the 'skip.slice=1' conf from 'sencha.cfg' and the build will fail
+#### sencha app upgrade          # used to update the app for a new sencha command version
+sencha app refresh          # used in development mode to include new packages
+sencha app clean            # used to remove no more used files (produced in previous builds)
+sencha app build production
+# replace the visiomatic builded files with the original (correct) ones
+/bin/cp -a ../packages/local/visiomatic/src/visiomatic/dist/* ../build/production/Target/packages/local/visiomatic/src/visiomatic/dist/
 ```
