@@ -1,6 +1,7 @@
 # Install ExtJS
 
 ```
+# NOTE, DO NOT USE ROOT USER TO INSTALL SENCHA CMD! (installed at root, it can want to change development files ownership to 'root')
 cd
 wget -c http://cdn.sencha.com/cmd/6.5.1/no-jre/SenchaCmd-6.5.1-linux-amd64.sh.zip
 unzip SenchaCmd-6.5.1-linux-amd64.sh.zip
