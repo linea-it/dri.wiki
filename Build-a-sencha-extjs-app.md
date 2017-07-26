@@ -25,6 +25,7 @@ sencha app build production
 # replace the visiomatic builded files with the original (correct) ones
 /bin/cp -a ../packages/local/visiomatic/src/visiomatic/dist/* ../build/production/Sky/packages/local/visiomatic/src/visiomatic/dist/
 /bin/cp -a ../packages/local/aladin/src/aladin/* ../build/production/Sky/packages/local/aladin/src/aladin/
+/bin/rm -f ../build/production/Sky/packages/local/aladin/src/aladin/aladin-src.js
 ```
 
 ## TargetViewer
