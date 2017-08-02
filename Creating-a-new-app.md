@@ -21,20 +21,18 @@ python manage.py startapp your_app_name
 ```
 from django.db import models
 
-import logging
-logger = logging.getLogger(__name__)
-
 
 # Create your models here.
 class YourModel(models.Model):
 
     ymd_name = models.CharField(
-        max_length=128, verbose_name='Internal Name')
+        max_length=128, verbose_name='Internal Name', help_text='This is the internal name for the model.')
     ymd_display_name = models.CharField(
-        max_length=128, verbose_name='Display Name')
+        max_length=128, verbose_name='Display Name', help_text='This is the model name to be displayed to the user.')
 
     def __str__(self):
         return self.ymd_display_name
+
 ```
 
 * Register the new model adding the information in the file inside ~/dri/api/your_app_name/admin.py, like the follow:
