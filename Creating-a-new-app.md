@@ -11,25 +11,6 @@ python manage.py startapp your_app_name
 
 * Add the app `your_app_name` in the var list PROJECT_APPS inside `~/dri/api/dri/settings/defaults.py`
 
-```
-    'handlers': {
-        [...]
-        'your_app_name': {
-            'level': 'DEBUG',
-            'class': 'logging.FileHandler',
-            'filename': os.path.join(LOG_DIR, 'your_app_name.log'),
-            'formatter': 'verbose'
-        },
-    },
-    'loggers': {
-        [...]
-        'your_app_name': {
-            'handlers': ['your_app_name'],
-            'level': 'DEBUG',
-        },
-    }
-```
-
 ## Naming convention
 * See [Naming convention](https://github.com/linea-it/dri/wiki/Naming-convention) before coding.
 
