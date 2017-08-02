@@ -3,10 +3,13 @@
 * Run the follow command to create the new app, here called `your_app_name`:
 
 ```
-django-admin.py startapp your_app_name
+cd ~/dri
+source env/bin/activate
+cd api
+python manage.py startapp your_app_name
 ```
 
-* Add the app `your_app_name` in the var list PROJECT_APPS inside `~/DRI/api/dri/settings/defaults.py`
+* Add the app `your_app_name` in the var list PROJECT_APPS inside `~/dri/api/dri/settings/defaults.py`
 
 ```
     'handlers': {
@@ -32,7 +35,7 @@ django-admin.py startapp your_app_name
 
 ## New Model 
 
-* Create the new model, here called `YourModel`, inside ~/DRI/api/your_app_name/models.py:
+* Create the new model, here called `YourModel`, inside ~/dri/api/your_app_name/models.py:
 
 ```
 from django.db import models
@@ -53,7 +56,7 @@ class YourModel(models.Model):
         return self.ymd_display_name
 ```
 
-* Register the new model adding the information in the file inside ~/DRI/api/your_app_name/admin.py, like the follow:
+* Register the new model adding the information in the file inside ~/dri/api/your_app_name/admin.py, like the follow:
 
 ```
 from django.contrib import admin
@@ -68,7 +71,7 @@ admin.site.register(YourModel)
 
 ## New Serializer
 
-* Create the new serializer inside ~/DRI/api/your_app_name/serializers.py:
+* Create the new serializer inside ~/dri/api/your_app_name/serializers.py:
 
 ```
 import logging
@@ -96,7 +99,7 @@ class YourModelSerializer(serializers.HyperlinkedModelSerializer):
 
 ## New View
 
-* Create the new view inside ~/DRI/api/your_app_name/views.py:
+* Create the new view inside ~/dri/api/your_app_name/views.py:
 
 ```
 import logging
@@ -121,7 +124,7 @@ class YourModelViewSet(viewsets.ModelViewSet):
     ordering_fields = ('id', 'ymd_name', 'ymd_display_name')
 ```
 
-* Add the follows line to the ~/DRI/api/dri/urls.py:
+* Add the follows line to the ~/dri/api/dri/urls.py:
 
 ```
 from your_app_name import views as your_app_name_views
