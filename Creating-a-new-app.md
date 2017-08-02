@@ -26,9 +26,13 @@ from django.db import models
 class YourModel(models.Model):
 
     ymd_name = models.CharField(
-        max_length=128, verbose_name='Internal Name', help_text='This is the internal name for the model.')
+        max_length=128,
+        verbose_name='Internal Name',
+        help_text='This is the internal name for the model.')
     ymd_display_name = models.CharField(
-        max_length=128, verbose_name='Display Name', help_text='This is the model name to be displayed to the user.')
+        max_length=128,     # if optional: null=True, blank=True, default=None
+        verbose_name='Display Name',
+        help_text='This is the model name to be displayed to the user.')
 
     def __str__(self):
         return self.ymd_display_name
