@@ -55,19 +55,30 @@ admin.site.register(YourModel)
 * Create the new serializer inside ~/dri/api/your_app_name/serializers.py:
 
 ```
-from rest_framework import serializers
+import django_filters
+from rest_framework import viewsets
+from rest_framework import filters
 from .models import YourModel
+from .serializers import YourModelSerializer
 
 
-class YourModelSerializer(serializers.HyperlinkedModelSerializer):
+class YourModelFilter(django_filters.FilterSet):
 
     class Meta:
-        model = YourModel
-        fields = (
-            'id',
-            'ymd_name',
-            'ymd_display_name'
-        )
+        model = Image
+        fields = ['id', 'ymd_name', 'ymd_display_name']
+
+
+class YourModelViewSet(viewsets.ModelViewSet):
+    """
+    API endpoint that allows YourModel to be viewed or edited
+    """
+
+    queryset = YourModel.objects.all()
+    serializer_class = YourModelSerializer
+    filter_backends = (filters.DjangoFilterBackend,)
+    filter_class = YourModelFilter
+
 ```
 
 
@@ -77,8 +88,9 @@ class YourModelSerializer(serializers.HyperlinkedModelSerializer):
 * Create the new view inside ~/dri/api/your_app_name/views.py:
 
 * docs here:
-- http://www.django-rest-framework.org/api-guide/filtering/#setting-filter-backends
-- https://django-filter.readthedocs.io/en/latest/guide/rest_framework.html#adding-a-filterset-with-filter-class
+ http://www.django-rest-framework.org/api-guide/filtering/#setting-filter-backends
+ https://django-filter.readthedocs.io/en/latest/guide/rest_framework.html#adding-a-filterset-with-filter-class
+ https://django-filter.readthedocs.io/en/latest/ref/filterset.html#meta-options
 
 ```
 from rest_framework import viewsets
