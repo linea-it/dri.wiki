@@ -55,6 +55,34 @@ admin.site.register(YourModel)
 * Create the new serializer inside ~/dri/api/your_app_name/serializers.py:
 
 ```
+from rest_framework import serializers
+from .models import YourModel
+
+
+class YourModelSerializer(serializers.HyperlinkedModelSerializer):
+
+    class Meta:
+        model = YourModel
+        fields = (
+            'id',
+            'ymd_name',
+            'ymd_display_name'
+        )
+
+```
+
+
+
+## New View
+
+* Create the new view inside ~/dri/api/your_app_name/views.py:
+
+* docs here:
+ http://www.django-rest-framework.org/api-guide/filtering/#setting-filter-backends
+ https://django-filter.readthedocs.io/en/latest/guide/rest_framework.html#adding-a-filterset-with-filter-class
+ https://django-filter.readthedocs.io/en/latest/ref/filterset.html#meta-options
+
+```
 import django_filters
 from rest_framework import viewsets
 from rest_framework import filters
@@ -79,35 +107,6 @@ class YourModelViewSet(viewsets.ModelViewSet):
     filter_backends = (filters.DjangoFilterBackend,)
     filter_class = YourModelFilter
 
-```
-
-
-
-## New View
-
-* Create the new view inside ~/dri/api/your_app_name/views.py:
-
-* docs here:
- http://www.django-rest-framework.org/api-guide/filtering/#setting-filter-backends
- https://django-filter.readthedocs.io/en/latest/guide/rest_framework.html#adding-a-filterset-with-filter-class
- https://django-filter.readthedocs.io/en/latest/ref/filterset.html#meta-options
-
-```
-from rest_framework import viewsets
-from .models import YourModel
-from .serializers import YourModelSerializer
-
-
-class YourModelViewSet(viewsets.ModelViewSet):
-    """
-    API endpoint that allows <your_model> to be viewed or edited
-    """
-
-    queryset = YourModel.objects.all()
-    serializer_class = YourModelSerializer
-    search_fields = ('ymd_name', 'ymd_display_name')
-    filter_fields = ('id', 'ymd_name', 'ymd_display_name')
-    ordering_fields = ('id', 'ymd_name', 'ymd_display_name')
 ```
 
 * Add the follows line to the ~/dri/api/dri/urls.py:
