@@ -77,8 +77,8 @@ class YourModelSerializer(serializers.HyperlinkedModelSerializer):
 * Create the new view inside ~/dri/api/your_app_name/views.py:
 
 * docs here:
-* * https://django-filter.readthedocs.io/en/latest/guide/rest_framework.html#quickstart
-* * https://django-filter.readthedocs.io/en/latest/guide/rest_framework.html#adding-a-filterset-with-filter-class
+ * http://www.django-rest-framework.org/api-guide/filtering/#setting-filter-backends
+ * https://django-filter.readthedocs.io/en/latest/guide/rest_framework.html#quickstart
 
 ```
 from rest_framework import viewsets
