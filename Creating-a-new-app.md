@@ -22,7 +22,6 @@ python manage.py startapp your_app_name
 from django.db import models
 
 
-# Create your models here.
 class YourModel(models.Model):
 
     ymd_name = models.CharField(
@@ -43,9 +42,8 @@ class YourModel(models.Model):
 
 ```
 from django.contrib import admin
-
-# Register your models here.
 from .models import YourModel
+
 
 admin.site.register(YourModel)
 ```
@@ -57,20 +55,14 @@ admin.site.register(YourModel)
 * Create the new serializer inside ~/dri/api/your_app_name/serializers.py:
 
 ```
-import logging
-
 from rest_framework import serializers
 from .models import YourModel
-
-logger = logging.getLogger(__name__)
 
 
 class YourModelSerializer(serializers.HyperlinkedModelSerializer):
 
     class Meta:
-
         model = YourModel
-
         fields = (
             'id',
             'ymd_name',
@@ -84,17 +76,16 @@ class YourModelSerializer(serializers.HyperlinkedModelSerializer):
 
 * Create the new view inside ~/dri/api/your_app_name/views.py:
 
-```
-import logging
+* docs here:
+** http://www.django-rest-framework.org/api-guide/filtering/#setting-filter-backends
+** https://django-filter.readthedocs.io/en/latest/guide/rest_framework.html#adding-a-filterset-with-filter-class
 
+```
 from rest_framework import viewsets
 from .models import YourModel
 from .serializers import YourModelSerializer
 
-logger = logging.getLogger(__name__)
 
-
-# Create your views here.
 class YourModelViewSet(viewsets.ModelViewSet):
     """
     API endpoint that allows <your_model> to be viewed or edited
@@ -120,8 +111,8 @@ router.register(r'<yourmodel>', your_app_name_views.YourModelViewSet)
 ## Migrate the model
 
 ```
-python manage.py makemigrations
-python manage.py migrate
+python manage.py makemigrations your_app_name
+python manage.py migrate your_app_name
 ```
 
 
