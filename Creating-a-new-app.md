@@ -69,11 +69,7 @@ class YourModelSerializer(serializers.HyperlinkedModelSerializer):
 
     class Meta:
         model = YourModel
-        fields = (
-            'id',
-            'ymd_name',
-            'ymd_display_name'
-        )
+        fields = ['id', 'ymd_name', 'ymd_display_name']
 
 ```
 
