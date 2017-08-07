@@ -78,13 +78,37 @@ class YourModelSerializer(serializers.HyperlinkedModelSerializer):
 
 * Create the new view inside ~/dri/api/your_app_name/views.py:
 
-* docs here:
- http://www.django-rest-framework.org/api-guide/filtering/#setting-filter-backends
- https://django-filter.readthedocs.io/en/latest/guide/rest_framework.html#adding-a-filterset-with-filter-class
- https://django-filter.readthedocs.io/en/latest/ref/filterset.html#meta-options
+
+NOTE: you can use the simple way to obtain a default view with standard filter functionalities
+
+```
+from rest_framework import viewsets
+from .models import YourModel
+from .serializers import YourModelSerializer
+
+
+class YourModelFilter(viewsets.ModelViewSet):
+    """
+    API endpoint that allows YourModel to be viewed or edited
+    """
+
+    queryset = YourModel.objects.all()
+    serializer_class = YourModelSerializer
+    filter_fields = ['id', 'ymd_name', 'ymd_display_name']
+
+```
+
+OR: you can define a custom Filter class to allow specific filter results
+
+http://www.django-rest-framework.org/api-guide/filtering/#setting-filter-backends
+
+https://django-filter.readthedocs.io/en/latest/guide/rest_framework.html#adding-a-filterset-with-filter-class
+
+https://django-filter.readthedocs.io/en/latest/ref/filterset.html#meta-options
 
 ```
 import django_filters
+from django.db.models import Q
 from rest_framework import viewsets
 from rest_framework import filters
 from .models import YourModel
@@ -92,10 +116,21 @@ from .serializers import YourModelSerializer
 
 
 class YourModelFilter(django_filters.FilterSet):
+    group_by_name = django_filters.MethodFilter(action='filter_group_by_name')
 
     class Meta:
-        model = Image
+        model = YourModel
         fields = ['id', 'ymd_name', 'ymd_display_name']
+
+    def filter_group_by_name(self, queryset, value):
+
+        name = value
+
+        q = queryset.filter(
+            Q(ymd_name=value) | Q(ymd_display_name=value)
+        )
+
+        return q
 
 
 class YourModelViewSet(viewsets.ModelViewSet):
