@@ -47,7 +47,6 @@ from .models import YourModel
 
 class ImageAdmin(admin.ModelAdmin):
     list_display = ['id', 'ymd_name', 'ymd_display_name']
-    list_display_links = ['id', 'ymd_name', 'ymd_display_name']
     search_fields = ['id', 'ymd_name', 'ymd_display_name']
 
 admin.site.register(YourModel, YourModelAdmin)
