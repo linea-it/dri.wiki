@@ -27,6 +27,8 @@ sencha app build production
 /bin/cp -a ../packages/local/aladin/src/aladin/* ../build/production/Sky/packages/local/aladin/src/aladin/
 /bin/rm -f ../build/production/Sky/packages/local/aladin/src/aladin/aladin-src.js
 /bin/rm -f ../build/production/Sky/packages/local/aladin/src/aladin/aladin-src.css
+/bin/cp -a ../packages/local/visiomatic/src/visiomatic/dist/* ../build/production/Target/packages/local/visiomatic/src/visiomatic/dist/
+/bin/cp -a ../packages/local/visiomatic/src/Leaflet/dist/leaflet.* ../build/production/Sky/packages/local/visiomatic/src/Leaflet/dist/
 ```
 
 ## TargetViewer
