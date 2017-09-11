@@ -42,4 +42,5 @@ sencha app clean            # used to remove no more used files (produced in pre
 sencha app build production
 # replace the visiomatic builded files with the original (correct) ones
 /bin/cp -a ../packages/local/visiomatic/src/visiomatic/dist/* ../build/production/Target/packages/local/visiomatic/src/visiomatic/dist/
+/bin/cp -a ../packages/local/visiomatic/src/Leaflet/dist/leaflet.* ../build/production/Target/packages/local/visiomatic/src/Leaflet/dist/
 ```
