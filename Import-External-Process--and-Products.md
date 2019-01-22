@@ -34,6 +34,8 @@ releases     |      |      |       | Lista dos Releases associados ao produto ve
 fields       |      |      |       | Lista dos Fields associados ao produto ver: [{fields}](#fields)|
 filter       | Char | 3    |       | Banda ex: g, r, i, z, Y ... Todos os valores disponíveis podem ser obtidos na Api projecthost/filters/.
 
+**Obs:** Caso os produtos não possuam campos field(s) e release(s) estes devem ser do tipo lista vazia. Caso contrário ocorrerá erro no registro do produto.
+
 ## Catalog
 name         | type | size | Null  | Description
 -------------|------|------|-------| ------------------------------------- |
@@ -173,5 +175,21 @@ Exemplo de para gerar a string_authorization no javascript.
 
 `var key = window.btoa(username + ':' + password);`
 
+## Troubleshooting
 
+1) A interface de produção não possui debug ativado então retornará erro 500 do servidor web. Para debug de problemas utilize a versão de testes.
+
+2) Para testes de inserção de dados utilizar a extensão *RESTer* no Mozilla:
+
+**Headers:**
+
+Method: POST  URL: https://example.com/dri/api/importexternalprocess/
+
+Name: Content-Type   Value: application/json
+
+Name: Authorization   Value: Token <ID do Token>
+
+**Body**
+
+Copiar e colar o conteúdo do .json
 
