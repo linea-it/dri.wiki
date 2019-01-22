@@ -179,7 +179,7 @@ Exemplo de para gerar a string_authorization no javascript.
 
 1) A interface de produção não possui debug ativado então retornará erro 500 do servidor web. Para debug de problemas utilize a versão de testes.
 
-2) Para testes de inserção de dados utilizar a extensão *RESTer* no Mozilla:
+2) Para testes de inserção de dados utilizar a extensão *RESTer* no Mozilla e preencher com os dados abaixo:
 
 **Headers:**
 
