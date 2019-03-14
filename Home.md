@@ -10,3 +10,6 @@ Welcome to the dri wiki!
 * [Updating your code](https://github.com/linea-it/dri/wiki/Updating-your-code)
 * [Create new App](https://github.com/linea-it/dri/wiki/Creating-a-new-app)
 * [Build a Sencha ExtJS app](https://github.com/linea-it/dri/wiki/Build-a-sencha-extjs-app)
+
+# Registering new data
+
