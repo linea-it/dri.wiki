@@ -10,3 +10,4 @@ In the section Coadd you can create or manage Release, Tags and add Datasets (co
 
 Look at an example of registering a dataset 
 
+![driadmindoc](https://user-images.githubusercontent.com/8430139/54446250-45af7700-4725-11e9-912e-4e8434d8b76b.png)
