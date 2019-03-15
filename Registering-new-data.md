@@ -2,11 +2,11 @@
 
 !!! In order to register new releases, tags, and co-added images one should use a script (TBD). !!!
 
-One alternative to register a handful of images or manage releases is to access the administration interface 
+One alternative to register a handful of images or manage releases is to access the administration interface, if you have the necessary permissions. 
 
 https://desportal.cosmology.illinois.edu/admin/
 
-In the section Coadd you can create or manage Release, Tags and add Datasets (coadd PTIF for Sky viewer).
+In the section Coadd you can create or manage Releases, Tags and add Datasets (PTIFs for Sky Viewer).
 
 Look at an example of registering a dataset 
 
