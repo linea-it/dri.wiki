@@ -42,3 +42,8 @@ Um produto pode estar associado a um ou mais releases.
 * Escolher o Produto cadastrado na etapa anterior. 
 * Escolher o Release e salvar. 
 ![](https://github.com/linea-it/dri/blob/master/Docs/howto_cadastro_mapas/howto_maps_5.png)
+
+### Registrar a Imagem 
+Alem de cadastrar o produto é necessário registrar a imagem, para que fique disponível no Aladin.
+* Acessar a Interface *Aladin › Images* clicar em *Add Image*
+* Preencher o campo URL usando prefixo ```https://desportal.cosmology.illinois.edu/data/maps``` adicionar ao final da url o path onde foi copiado o mapa.
