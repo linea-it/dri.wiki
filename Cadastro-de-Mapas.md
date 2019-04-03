@@ -19,11 +19,4 @@ está interface é acessível pela url: *https://desportal.cosmology.illinois.ed
 Um mapa é considerado um produto, e todo produto tem que ter um processo. 
 neste caso por ser um mapa externo ele não tem processo. 
 
-### Cadastro de Processo
-Na interface de admin acessar a tela ``` Product_Register -> External Proccess ``` clicar em ADD External Proccess. 
 
-
-
-
-foi criado um processo fictício. no caso de já haver um processo fictício o mesmo deve ser utilizado. 
-  
