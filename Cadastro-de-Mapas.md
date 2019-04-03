@@ -17,6 +17,10 @@ neste exemplo a classe é *Bad Regions* e o mapa é *y1a1_gold_1.0.3/* o diretó
 está interface é acessível pela url: *https://desportal.cosmology.illinois.edu/admin/* e é necessário ter permissão para utiliza-la. 
 
 Um mapa é considerado um produto, e todo produto tem que ter um processo. 
-neste caso por ser um mapa externo ele não tem processo. 
+neste caso por ser um mapa externo ele não tem processo mais será associado a um processo fictício.
+caso não exista um processo pode seguir os passos deste link [cadastro manual de processo](https://github.com/linea-it/dri/wiki/Cadastro-Manual-de-Processo) 
+
+
+
 
 
