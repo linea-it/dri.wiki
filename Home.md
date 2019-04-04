@@ -12,4 +12,5 @@ Welcome to the dri wiki!
 * [Build a Sencha ExtJS app](https://github.com/linea-it/dri/wiki/Build-a-sencha-extjs-app)
 
 # Registering new data
-
+* [manual registration process](https://github.com/linea-it/dri/wiki/Cadastro-Manual-de-Processo)
+* [manual registration maps](https://github.com/linea-it/dri/wiki/Cadastro-de-Mapas)
