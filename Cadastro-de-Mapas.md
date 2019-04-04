@@ -46,6 +46,6 @@ Um produto pode estar associado a um ou mais releases.
 ### Registrar a Imagem 
 Alem de cadastrar o produto é necessário registrar a imagem, para que fique disponível no Aladin.
 * Acessar a Interface *Aladin › Images* clicar em *Add Image*
-* Preencher o campo URL usando prefixo ```https://desportal.cosmology.illinois.edu/data/maps``` adicionar ao final da url o path onde foi copiado o mapa.
+* Preencher o campo URL usando prefixo ```https://desportal.cosmology.illinois.edu/data/maps``` adicionar ao final da url o path onde foi copiado o mapa neste exemplo é ```/bad_region/y1a1_gold_1.0.3``` o resultado é o campo URL com o valor ```https://desportal.cosmology.illinois.edu/data/maps/bad_region/y1a1_gold_1.0.3```.
 
 ![](https://github.com/linea-it/dri/blob/master/Docs/howto_cadastro_mapas/howto_maps_6.png)
