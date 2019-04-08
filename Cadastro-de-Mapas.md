@@ -5,7 +5,9 @@ este cadastro é manual por que não foi implementado a integração de mapas ge
 *este passo a passo considera o ambiente do DRI Colaboração.*
 
 ### Geração do Mapa
-TODO:
+
+Para o ano 1, o mapa veio de [Y1A1_Gold_Footprint_and_Bad_Regions](https://cdcvs.fnal.gov/redmine/projects/des-y1/wiki/Y1A1_Gold_Footprint_and_Bad_Regions). 
+O arquivo não tem o formato necessário para o Aladin, e foi adaptado com o seguinte [notebook](https://jupyter.linea.gov.br/user/ogando/notebooks/notebooks/public/Ogando/DRI/convert_badregions.ipynb).
 
 ## Copiar o Mapa para o ambiente. 
 é necessário ter acesso as maquinas "deslogin" e "desportal" e ao usuário "dri". 
